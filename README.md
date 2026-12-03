@@ -1,4 +1,4 @@
-from PIL import Image11
+from PIL import Image
 
 DELIMITER = "#####"
 
